@@ -1,0 +1,256 @@
+        /* Reset default margin and padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Styling for the header */
+        header {
+            /* background-image: url(https://thumbs.dreamstime.com/b/vintage-grunge-old-paper-texture-as-background-38422538.jpg);
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: 100%; */
+            
+            background-color: #9e3816; /* Green background */
+            display: flex; /* Enables flexbox for horizontal layout */
+            color: beige;              /* White text color */
+            padding: 20px;             /* Space around the header content */
+            text-align: center;        /* Center-align text */
+            align-items: center;
+            font-family: 'Arial', sans-serif; /* Set the font family */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5); /* Shadow for depth */
+            width: 100%;                /* Set width to 80% of the viewport */
+            padding: 1px;
+        }
+
+        .header-logo {
+            width: 100px; /* Adjust the size of the image */
+            height: auto; /* Maintain aspect ratio */
+            margin-right: 15px; /* Add space between image and text */
+        }
+
+        /* Styling for the h1 inside the header */
+        header h1 {
+            font-size: 1.5em;            /* Large font size for the title */
+        }
+
+        /* Styling for the paragraph inside the header */
+        header p {
+            font-size: 2em;          /* Larger font size for the paragraph */
+        }
+
+        .carousel {
+            margin-top: 50px;
+            margin-bottom: 25px;
+        }
+
+        body{
+            background-image: url(https://img.freepik.com/premium-photo/old-paper-texture-background_118047-1365.jpg?semt=ais_hybrid);
+            /* background-color: #edbf6f; */
+            background-size: contain; /* or */
+            background-position: center center; /* Centers the image */
+            background-repeat: no-repeat; /* Ensures the image doesn't repeat */
+            background-attachment: fixed; /* Keeps the background fixed when scrolling (optional) */
+            background-size: 100%; /* or any percentage */
+
+            margin: 0;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Card container (to hold all the cards) */
+        .card-container {
+            background-color: #9d2424; /* Light gray */
+            display: flex;
+            justify-content: center; /* Centers the cards horizontally within the container */
+            flex-wrap: column; /* Allows the cards to wrap to the next line if there's not enough space */
+            padding: 20px;
+        }
+
+        /* Row container (for the 2 rows of cards) */
+        .card-row {
+            display: flex;
+            justify-content: center; /* Centers cards horizontally in each row */
+            margin-bottom: 20px; /* Space between the rows */
+        }
+
+        /* Card container*/
+        .card {
+            width: 300px; /* Width of the card */
+            padding: 20px; /* Spacing inside the card */
+            margin: 20px; /* Space between cards */
+            border: 1px solid #ddd; /* Light border around the card */
+            border-radius: 8px; /* Rounded corners */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+            background-color: white; /* Background color of the card */
+            font-family: 'Arial', sans-serif; /* Set the font family */
+            transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth animation */
+            /*display: inline-block; /* Allows multiple cards to be inline */
+            vertical-align: top; /* Aligns cards vertically */
+            
+            text-align: center;
+            justify-content: center;
+            flex-direction: column;
+            display: flex;
+            height: auto;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            color: white;
+            background-color: #007bff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+            
+        }
+        
+        button:hover {
+            background-color: #0056b3;
+        }
+        
+        /* Popup Styling */
+        .popup {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .popup img {
+            width: 60%;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+        .popup-content {
+            position: relative;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .popup-content img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+        
+        /* Close Button */
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 30px;
+            color: white;
+            cursor: pointer;
+        }
+        
+
+        /* Hover effect for the card */
+        .card:hover {
+            transform: translateY(-5px); /* Slight lift when hovering */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Stronger shadow */
+        }
+
+        /* Image inside the card */
+        .card img {
+            width: 100%; /* Make the image take up the full width of the card */
+            border-radius: 4px; /* Rounded corners for the image */
+        }
+
+        /* Title inside the card */
+        .card h1 {
+            text-align: center;
+            font-size: 1.5em; /* Large font size */
+            margin-top: 15px; /* Space above the title */
+        }
+
+        /* Description inside the card */
+        .card p {
+            text-align: center;
+            font-size: 1em; /* Normal text size */
+            color: #1f1f1f; /* Slightly gray color for text */
+            margin-top: 10px; /* Space above the paragraph */
+            margin-bottom: 10px;
+        }
+
+        /* Font Pemisah */
+        .font-pemisah {
+            font-family: 'Arial', sans-serif; /* Set the font family */
+            text-align: center;
+            color: beige;
+        }
+
+        .font-Pemisah-tambahan {
+            font-family: 'Arial', sans-serif; /* Set the font family */
+            text-align: center;
+            color: black;
+        }
+
+        .video-container {
+            display: flex; /* Aligns videos in a row */
+            justify-content: space-between; /* Adds spacing between them */
+            gap: 20px; /* Adds spacing between videos */
+            padding: 20px;
+        }
+
+        video {
+            width: 30%; /* Ensures videos take up equal space */
+            height: auto; /* Keeps aspect ratio */
+            margin-bottom: 50px;
+        }
+
+        .image-container {
+            display: flex;  /* Aligns images in a row */
+            justify-content: space-between;  /* Adds spacing between images */
+            gap: 10px;  /* Space between images */
+            padding: 20px;
+            align-items: center;
+        }
+
+
+        .image-container img {
+            width: 19%;  /* Ensures all images fit in one row */
+            height: auto;  /* Maintains aspect ratio */
+            border-radius: 10px;  /* Optional: Adds rounded corners */
+            justify-content: center;
+            gap: 10px;
+            padding: 20px;
+            align-items: center;
+        }
+
+        .image-container-spc img {
+            width: 25%;  /* Ensures all images fit in one row */
+            height: auto;  /* Maintains aspect ratio */
+            border-radius: 0px;  /* Optional: Adds rounded corners */
+            justify-content: center;
+            gap: 10px;
+            align-items: center;
+            margin-left: 15px;
+            margin-right: 15px;
+            margin-bottom: 10px;
+        }
+
+        .image-container-epic img {
+            margin: 0;
+            width: 35%;  /* Ensures all images fit in one row */
+            height: auto;  /* Maintains aspect ratio */
+            border-radius: 10px;  /* Optional: Adds rounded corners */
+            justify-content: center;
+            gap: 10px;
+            align-items: center;
+        }
+        
